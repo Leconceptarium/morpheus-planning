@@ -1,6 +1,6 @@
 {
   "_format": "morpheus-planning",
-  "_exportedAt": "2026-11-26T19:42:32.186Z",
+  "_exportedAt": "2026-11-30T16:50:54.697Z",
   "config": {
     "team": "Morpheus Experience",
     "employees": [
@@ -2494,35 +2494,36 @@
       "s2e": ""
     },
     "maxence|2026-12-04": {
-      "role": "Bar/Escape",
-      "s1s": "09:30",
-      "s1e": "00:00"
-    },
-    "maxence|2026-12-05": {
-      "role": "Bar/Escape",
-      "s2s": "15:30",
-      "s2e": "00:00"
-    },
-    "maxence|2026-12-06": {
-      "role": "Bar/Escape",
-      "s2s": "09:30",
-      "s2e": "22:00"
-    },
-    "johan|2026-12-04": {
-      "role": "Bar/Escape",
+      "role": "Game master",
       "s1s": "09:30",
       "s1e": "15:30"
     },
-    "johan|2026-12-05": {
+    "maxence|2026-12-05": {
       "role": "Bar/Escape",
-      "s2e": "",
       "s2s": "",
+      "s2e": "",
       "s1s": "09:30",
       "s1e": "00:00"
     },
+    "maxence|2026-12-06": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2026-12-04": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "johan|2026-12-05": {
+      "role": "Game master",
+      "s2e": "",
+      "s2s": "",
+      "s1s": "13:30",
+      "s1e": "23:45"
+    },
     "johan|2026-12-06": {
-      "role": "Bar/Escape",
-      "s2e": "15:30",
+      "role": "Game master",
+      "s2e": "21:45",
       "s2s": "09:30"
     },
     "yousra|2026-12-05": {
@@ -2550,15 +2551,18 @@
     "maxence|2026-12-01": {
       "role": "Bar",
       "s2s": "13:30",
-      "s2e": "22:00"
+      "s2e": "21:45"
     },
     "maxence|2026-12-02": {
       "role": "Repos",
       "_autoRest": true
     },
     "maxence|2026-12-03": {
-      "role": "Repos",
-      "_autoRest": true
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
     },
     "damien|2026-11-30": {
       "role": "Game master",
@@ -2611,20 +2615,17 @@
     },
     "johan|2026-12-01": {
       "role": "Game master",
-      "s1s": "13:30",
-      "s1e": "22:00"
+      "s1s": "15:30",
+      "s1e": "21:45"
     },
     "johan|2026-12-02": {
       "role": "Bar",
       "s1s": "13:30",
-      "s1e": "22:00"
+      "s1e": "21:45"
     },
     "johan|2026-12-03": {
-      "role": "Bar",
-      "s2s": "13:30",
-      "s2e": "21:30",
-      "s1s": "",
-      "s1e": ""
+      "role": "Repos",
+      "_autoRest": true
     },
     "maxence|2026-12-07": {
       "role": "Game master",
@@ -2779,8 +2780,11 @@
       "s1e": "22:00"
     },
     "maxence|2026-12-17": {
-      "role": "Repos",
-      "_autoRest": true
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
     },
     "maxence|2026-12-18": {
       "role": "Bar/Escape",
@@ -2809,13 +2813,16 @@
       "s2e": ""
     },
     "damien|2026-12-16": {
-      "role": "Repos",
-      "_autoRest": true
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "18:00",
+      "s2s": "",
+      "s2e": ""
     },
     "damien|2026-12-17": {
       "role": "Game master",
       "s1s": "13:30",
-      "s1e": "22:00",
+      "s1e": "17:30",
       "s2s": "",
       "s2e": ""
     },
@@ -3590,7 +3597,7 @@
     "maxence|2027-01-30": {
       "role": "Bar",
       "s1s": "09:30",
-      "s1e": "00:00"
+      "s1e": "23:45"
     },
     "maxence|2027-01-31": {
       "role": "Bar/Escape",
@@ -3706,7 +3713,7 @@
     "johan|2027-01-30": {
       "role": "Game master",
       "s1s": "13:30",
-      "s1e": "00:00"
+      "s1e": "23:45"
     },
     "johan|2027-01-31": {
       "role": "Bar/Escape",
@@ -3891,7 +3898,6 @@
     "yousra|2026-12-09": "RH",
     "yousra|2026-12-10": "RH",
     "damien|2026-12-14": "RH",
-    "damien|2026-12-16": "RH",
     "yousra|2026-12-14": "RH",
     "yousra|2026-12-15": "RH",
     "yousra|2026-12-16": "RH",
@@ -3919,8 +3925,6 @@
     "damien|2026-12-24": "RH",
     "yousra|2026-12-24": "RH",
     "damien|2026-12-18": "RH",
-    "maxence|2026-12-17": "RH",
-    "maxence|2026-12-03": "RH",
     "johan|2026-12-22": "RH",
     "johan|2026-12-15": "RH",
     "maxence|2027-01-07": "RH",
@@ -3964,6 +3968,8 @@
     "maxence|2027-01-27": "RH",
     "johan|2027-01-27": "RH",
     "damien|2027-01-31": "RH",
-    "yousra|2027-01-30": "RH"
+    "yousra|2027-01-30": "RH",
+    "maxence|2026-12-06": "RH",
+    "johan|2026-12-03": "RH"
   }
 }
