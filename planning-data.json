@@ -1,6 +1,6 @@
 {
   "_format": "morpheus-planning",
-  "_exportedAt": "2026-12-18T09:07:39.732Z",
+  "_exportedAt": "2026-12-18T18:21:20.385Z",
   "config": {
     "team": "Morpheus Experience",
     "employees": [
@@ -24,6 +24,12 @@
         "id": "johan",
         "name": "Johan M",
         "contract": 0
+      },
+      {
+        "id": "armelle-m-sr34",
+        "name": "Armelle M",
+        "contract": 12,
+        "start": "2027-01-06"
       }
     ],
     "roles": [
@@ -46,7 +52,7 @@
         "br": "#E4CD93"
       },
       {
-        "name": "Bar/Escape",
+        "name": "Bar/GM",
         "bg": "#D6E9E6",
         "fg": "#2F5450",
         "br": "#AFD4CE"
@@ -68,6 +74,12 @@
         "bg": "#EFE0D2",
         "fg": "#6A4B33",
         "br": "#E0C7AE"
+      },
+      {
+        "name": "Communication/ GM",
+        "bg": "#E7DCF1",
+        "fg": "#4A3A63",
+        "br": "#CDBBE4"
       }
     ],
     "codes": [
@@ -574,7 +586,7 @@
       "s1s": "11:00"
     },
     "damien|2026-08-15": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2s": "14:00",
       "s2e": "21:30"
     },
@@ -611,12 +623,12 @@
       "s2e": "00:00"
     },
     "damien|2026-08-16": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2e": "21:45",
       "s2s": "15:45"
     },
     "maxence|2026-08-16": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "22:00"
     },
@@ -668,7 +680,7 @@
       "role": "Repos"
     },
     "damien|2026-08-22": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2e": "00:00",
       "s2s": "15:45"
     },
@@ -720,7 +732,7 @@
       "s2s": "13:00"
     },
     "maxence|2026-08-23": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:30"
     },
@@ -779,12 +791,12 @@
       "s2e": "22:00"
     },
     "maxence|2026-08-26": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2s": "13:30",
       "s2e": "22:00"
     },
     "damien|2026-08-28": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2s": "09:30",
       "s2e": "18:45"
     },
@@ -804,7 +816,7 @@
       "s2e": "00:30"
     },
     "maxence|2026-08-29": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2s": "13:45",
       "s2e": "00:00"
     },
@@ -824,7 +836,7 @@
       "s2e": "17:45"
     },
     "damien|2026-08-26": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2s": "13:30",
       "s2e": "22:00"
     },
@@ -948,7 +960,7 @@
       "s1e": "21:00"
     },
     "maxence|2026-09-05": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:30"
     },
@@ -1002,37 +1014,37 @@
       "s1e": "22:00"
     },
     "maxence|2026-09-04": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "19:45"
     },
     "maxence|2026-09-07": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "13:30",
       "s1e": "22:00"
     },
     "johan|2026-09-07": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "13:30",
       "s1e": "22:00"
     },
     "johan|2026-09-08": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1e": "22:00",
       "s1s": "13:30"
     },
     "maxence|2026-09-08": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "13:30",
       "s1e": "22:00"
     },
     "maxence|2026-09-09": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "13:30",
       "s1e": "22:00"
     },
     "johan|2026-09-09": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "13:30",
       "s1e": "22:00"
     },
@@ -1076,7 +1088,7 @@
       "s1e": "23:00"
     },
     "maxence|2026-09-11": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1e": "17:30",
       "s1s": "09:30"
     },
@@ -1086,7 +1098,7 @@
       "s1e": "15:30"
     },
     "maxence|2026-09-13": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "19:30"
     },
@@ -1096,7 +1108,7 @@
       "s1e": "21:45"
     },
     "damien|2026-09-12": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1e": "00:00",
       "s1s": "14:00"
     },
@@ -1110,12 +1122,12 @@
       "_autoRest": true
     },
     "damien|2026-09-11": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "14:00",
       "s1e": "00:00"
     },
     "damien|2026-09-13": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "12:30",
       "s1e": "22:30"
     },
@@ -1164,7 +1176,7 @@
       "s1e": "22:00"
     },
     "maxence|2026-09-18": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "23:45"
     },
@@ -1238,7 +1250,7 @@
       "s1e": "20:00"
     },
     "johan|2026-09-25": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "15:30",
       "s1e": "00:00"
     },
@@ -1336,7 +1348,7 @@
       "_autoRest": true
     },
     "maxence|2026-09-26": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
@@ -1442,17 +1454,17 @@
       "s1e": "15:00"
     },
     "maxence|2026-10-02": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
     "maxence|2026-10-03": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
     "maxence|2026-10-04": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "22:00"
     },
@@ -1485,17 +1497,17 @@
       "s2e": "22:00"
     },
     "maxence|2026-10-09": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
     "maxence|2026-10-10": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
     "maxence|2026-10-11": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "22:00"
     },
@@ -1603,17 +1615,17 @@
       "s1e": "22:00"
     },
     "maxence|2026-10-16": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
     "maxence|2026-10-17": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
     "maxence|2026-10-18": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "22:00"
     },
@@ -1718,17 +1730,17 @@
       "s1e": "22:00"
     },
     "maxence|2026-10-23": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
     "maxence|2026-10-24": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
     "maxence|2026-10-25": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "22:00"
     },
@@ -1816,7 +1828,7 @@
       "s1e": "22:00"
     },
     "maxence|2026-10-27": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2s": "13:30",
       "s2e": "22:00"
     },
@@ -1831,21 +1843,21 @@
       "s1e": "22:00"
     },
     "maxence|2026-10-30": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00",
       "s2s": "",
       "s2e": ""
     },
     "maxence|2026-10-31": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:30",
       "s2e": "00:00",
       "s2s": "22:00"
     },
     "maxence|2026-11-01": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "13:30"
     },
@@ -1918,14 +1930,14 @@
       "s1e": "22:00"
     },
     "johan|2026-10-30": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "16:30",
       "s2s": "22:00",
       "s2e": "00:00"
     },
     "johan|2026-10-31": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2s": "",
       "s2e": "",
       "s1s": "09:30",
@@ -1968,7 +1980,7 @@
       "_autoRest": true
     },
     "maxence|2026-11-06": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
@@ -1978,7 +1990,7 @@
       "s1e": "00:00"
     },
     "maxence|2026-11-08": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:45"
     },
@@ -2064,7 +2076,7 @@
       "s1e": "22:00"
     },
     "johan|2026-11-06": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "15:00",
       "s1e": "00:00",
       "s2s": "",
@@ -2078,7 +2090,7 @@
       "s2e": ""
     },
     "johan|2026-11-08": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "17:30",
       "s2s": "",
@@ -2105,7 +2117,7 @@
       "s1e": "22:00"
     },
     "maxence|2026-11-13": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "13:45"
     },
@@ -2115,7 +2127,7 @@
       "s1e": "00:00"
     },
     "maxence|2026-11-15": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:45"
     },
@@ -2205,7 +2217,7 @@
       "s1e": "22:00"
     },
     "johan|2026-11-13": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:30"
     },
@@ -2215,7 +2227,7 @@
       "s1e": "15:30"
     },
     "johan|2026-11-15": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "14:30"
     },
@@ -2240,7 +2252,7 @@
       "s1e": "22:00"
     },
     "maxence|2026-11-20": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "13:45"
     },
@@ -2250,7 +2262,7 @@
       "s1e": "00:00"
     },
     "maxence|2026-11-22": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "14:30"
     },
@@ -2337,7 +2349,7 @@
       "s1e": "22:00"
     },
     "johan|2026-11-20": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:30"
     },
@@ -2347,7 +2359,7 @@
       "s1e": "16:00"
     },
     "johan|2026-11-22": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "12:30"
     },
@@ -2372,7 +2384,7 @@
       "s1e": "22:00"
     },
     "maxence|2026-11-27": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:30"
     },
@@ -2382,7 +2394,7 @@
       "s1e": "00:00"
     },
     "maxence|2026-11-29": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "14:30"
     },
@@ -2472,7 +2484,7 @@
       "s1e": "22:00"
     },
     "johan|2026-11-27": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:45"
     },
@@ -2482,7 +2494,7 @@
       "s1e": "15:30"
     },
     "johan|2026-11-29": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "13:30"
     },
@@ -2499,7 +2511,7 @@
       "s1e": "15:30"
     },
     "maxence|2026-12-05": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s2s": "",
       "s2e": "",
       "s1s": "09:30",
@@ -2647,7 +2659,7 @@
       "s1e": "22:00"
     },
     "maxence|2026-12-11": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "18:00",
       "s1e": "00:00"
     },
@@ -2657,7 +2669,7 @@
       "s1e": "00:00"
     },
     "maxence|2026-12-13": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:00"
     },
@@ -2750,7 +2762,7 @@
       "s1e": "22:00"
     },
     "johan|2026-12-11": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
@@ -2760,7 +2772,7 @@
       "s1e": "15:45"
     },
     "johan|2026-12-13": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "13:45"
     },
@@ -2787,7 +2799,7 @@
       "s2e": ""
     },
     "maxence|2026-12-18": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "23:45"
     },
@@ -2890,12 +2902,12 @@
       "s1e": "22:00"
     },
     "johan|2026-12-18": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "15:45",
       "s1e": "00:00"
     },
     "johan|2026-12-19": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "00:00"
     },
@@ -2934,7 +2946,7 @@
       "s1e": "19:30"
     },
     "maxence|2026-12-27": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:45"
     },
@@ -3032,7 +3044,7 @@
       "s1e": "19:30"
     },
     "johan|2026-12-27": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "13:45"
     },
@@ -3065,7 +3077,7 @@
       "s1e": "00:00"
     },
     "maxence|2027-01-03": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:45"
     },
@@ -3167,7 +3179,7 @@
       "s1e": "15:30"
     },
     "johan|2027-01-03": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "13:30"
     },
@@ -3191,17 +3203,17 @@
       "_autoRest": true
     },
     "maxence|2027-01-08": {
-      "role": "Bar/Escape",
-      "s1s": "18:00",
-      "s1e": "00:00"
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "17:30"
     },
     "maxence|2027-01-09": {
       "role": "Bar",
-      "s1s": "15:30",
+      "s1s": "15:45",
       "s1e": "00:00"
     },
     "maxence|2027-01-10": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:45"
     },
@@ -3255,13 +3267,13 @@
     },
     "yousra|2027-01-08": {
       "role": "Bar",
-      "s2s": "09:30",
+      "s2s": "09:45",
       "s2e": "18:00"
     },
     "yousra|2027-01-09": {
       "role": "Bar",
       "s1s": "09:45",
-      "s1e": "15:30"
+      "s1e": "15:45"
     },
     "yousra|2027-01-10": {
       "role": "Bar",
@@ -3288,8 +3300,8 @@
       "s1e": "22:00"
     },
     "johan|2027-01-08": {
-      "role": "Bar/Escape",
-      "s1s": "09:30",
+      "role": "Bar/GM",
+      "s1s": "17:30",
       "s1e": "00:00"
     },
     "johan|2027-01-09": {
@@ -3298,7 +3310,7 @@
       "s1e": "17:30"
     },
     "johan|2027-01-10": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:30"
     },
@@ -3322,9 +3334,9 @@
       "_autoRest": true
     },
     "maxence|2027-01-15": {
-      "role": "Bar/Escape",
+      "role": "Game master",
       "s1s": "09:30",
-      "s1e": "00:00"
+      "s1e": "19:30"
     },
     "maxence|2027-01-16": {
       "role": "Bar",
@@ -3332,7 +3344,7 @@
       "s1e": "00:00"
     },
     "maxence|2027-01-17": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:45"
     },
@@ -3386,7 +3398,7 @@
     },
     "yousra|2027-01-15": {
       "role": "Bar",
-      "s2s": "09:30",
+      "s2s": "09:45",
       "s2e": "18:00"
     },
     "yousra|2027-01-16": {
@@ -3397,7 +3409,7 @@
     "yousra|2027-01-17": {
       "role": "Bar",
       "s1s": "15:45",
-      "s1e": "21:30"
+      "s1e": "21:45"
     },
     "johan|2027-01-11": {
       "role": "Bar",
@@ -3419,17 +3431,17 @@
       "s1e": "22:00"
     },
     "johan|2027-01-15": {
-      "role": "Bar/Escape",
+      "role": "Bar",
       "s1s": "18:00",
       "s1e": "00:00"
     },
     "johan|2027-01-16": {
       "role": "Game master",
-      "s1s": "09:45",
+      "s1s": "09:30",
       "s1e": "17:30"
     },
     "johan|2027-01-17": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "15:30"
     },
@@ -3453,17 +3465,17 @@
       "_autoRest": true
     },
     "maxence|2027-01-22": {
-      "role": "Bar/Escape",
+      "role": "Bar",
       "s1s": "18:00",
       "s1e": "00:00"
     },
     "maxence|2027-01-23": {
       "role": "Bar",
-      "s1s": "15:30",
+      "s1s": "15:45",
       "s1e": "00:00"
     },
     "maxence|2027-01-24": {
-      "role": "Bar/Escape",
+      "role": "Bar",
       "s1s": "09:30",
       "s1e": "15:45"
     },
@@ -3483,11 +3495,14 @@
     "damien|2027-01-21": {
       "role": "Game master",
       "s1s": "13:30",
-      "s1e": "22:00"
+      "s1e": "17:45"
     },
     "damien|2027-01-22": {
-      "role": "Repos",
-      "_autoRest": true
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "13:45",
+      "s2s": "",
+      "s2e": ""
     },
     "damien|2027-01-23": {
       "role": "Game master",
@@ -3517,13 +3532,13 @@
     },
     "yousra|2027-01-22": {
       "role": "Bar",
-      "s2s": "09:30",
+      "s2s": "09:45",
       "s2e": "18:00"
     },
     "yousra|2027-01-23": {
       "role": "Bar",
       "s1s": "09:45",
-      "s1e": "15:30"
+      "s1e": "15:45"
     },
     "yousra|2027-01-24": {
       "role": "Bar",
@@ -3541,7 +3556,7 @@
     },
     "johan|2027-01-20": {
       "role": "Game master",
-      "s1s": "13:30",
+      "s1s": "17:30",
       "s1e": "22:00"
     },
     "johan|2027-01-21": {
@@ -3550,9 +3565,9 @@
       "s1e": "22:00"
     },
     "johan|2027-01-22": {
-      "role": "Bar/Escape",
-      "s1s": "09:30",
-      "s1e": "00:00"
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "19:45"
     },
     "johan|2027-01-23": {
       "role": "Game master",
@@ -3560,7 +3575,7 @@
       "s1e": "17:30"
     },
     "johan|2027-01-24": {
-      "role": "Bar/Escape",
+      "role": "Game master",
       "s1s": "09:30",
       "s1e": "15:30"
     },
@@ -3595,11 +3610,11 @@
     },
     "maxence|2027-01-30": {
       "role": "Bar",
-      "s1s": "09:30",
+      "s1s": "14:30",
       "s1e": "23:45"
     },
     "maxence|2027-01-31": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "21:30"
     },
@@ -3630,16 +3645,16 @@
       "s2e": ""
     },
     "damien|2027-01-29": {
-      "role": "Game master",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "17:30",
       "s2s": "",
       "s2e": ""
     },
     "damien|2027-01-30": {
-      "role": "Game master",
+      "role": "Bar",
       "s1s": "09:30",
-      "s1e": "13:30"
+      "s1e": "14:30"
     },
     "damien|2027-01-31": {
       "role": "Repos",
@@ -3670,7 +3685,7 @@
     "yousra|2027-01-29": {
       "role": "Bar",
       "s1s": "09:45",
-      "s1e": "17:30",
+      "s1e": "14:30",
       "s2s": "",
       "s2e": ""
     },
@@ -3704,20 +3719,141 @@
     },
     "johan|2027-01-29": {
       "role": "Game master",
-      "s1s": "17:30",
+      "s1s": "19:30",
       "s1e": "00:00",
       "s2s": "",
       "s2e": ""
     },
     "johan|2027-01-30": {
       "role": "Game master",
-      "s1s": "13:30",
+      "s1s": "15:30",
       "s1e": "23:45"
     },
     "johan|2027-01-31": {
-      "role": "Bar/Escape",
+      "role": "Bar/GM",
       "s1s": "09:30",
       "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-06": {
+      "role": "Formation",
+      "s1s": "17:30",
+      "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-09": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-07": {
+      "role": "Formation",
+      "s1s": "17:30",
+      "s1e": "21:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "armelle-m-sr34|2027-01-08": {
+      "role": "Formation",
+      "s1s": "19:45",
+      "s1e": "23:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "armelle-m-sr34|2027-01-10": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-15": {
+      "s1e": "23:45",
+      "s1s": "19:45",
+      "role": "Communication/ GM"
+    },
+    "armelle-m-sr34|2027-01-13": {
+      "role": "Communication/ GM",
+      "s1s": "17:30",
+      "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-14": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-16": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-17": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-12": {
+      "role": "Formation",
+      "s1s": "17:30",
+      "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-11": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-21": {
+      "role": "Communication/ GM",
+      "s1s": "17:30",
+      "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-18": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-19": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-20": {
+      "role": "Communication/ GM",
+      "s1s": "13:30",
+      "s1e": "17:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "armelle-m-sr34|2027-01-22": {
+      "role": "Communication/ GM",
+      "s2s": "19:45",
+      "s2e": "23:45"
+    },
+    "armelle-m-sr34|2027-01-23": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-24": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-30": {
+      "role": "Communication/ GM",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "armelle-m-sr34|2027-01-31": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-29": {
+      "role": "Communication/ GM",
+      "s1s": "13:30",
+      "s1e": "19:30"
+    },
+    "armelle-m-sr34|2027-01-25": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-26": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-27": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-28": {
+      "_autoRest": true,
+      "role": "Repos"
     }
   },
   "absences": {
@@ -3946,7 +4082,6 @@
     "maxence|2027-01-21": "RH",
     "damien|2027-01-18": "RH",
     "damien|2027-01-20": "RH",
-    "damien|2027-01-22": "RH",
     "yousra|2027-01-18": "RH",
     "yousra|2027-01-19": "RH",
     "yousra|2027-01-20": "RH",
@@ -3970,6 +4105,21 @@
     "maxence|2026-12-06": "RH",
     "johan|2026-12-03": "RH",
     "maxence|2026-12-19": "RH",
-    "damien|2026-12-22": "RH"
+    "damien|2026-12-22": "RH",
+    "armelle-m-sr34|2027-01-10": "RH",
+    "armelle-m-sr34|2027-01-14": "RH",
+    "armelle-m-sr34|2027-01-16": "RH",
+    "armelle-m-sr34|2027-01-17": "RH",
+    "armelle-m-sr34|2027-01-11": "RH",
+    "armelle-m-sr34|2027-01-09": "RH",
+    "armelle-m-sr34|2027-01-18": "RH",
+    "armelle-m-sr34|2027-01-19": "RH",
+    "armelle-m-sr34|2027-01-23": "RH",
+    "armelle-m-sr34|2027-01-24": "RH",
+    "armelle-m-sr34|2027-01-31": "RH",
+    "armelle-m-sr34|2027-01-25": "RH",
+    "armelle-m-sr34|2027-01-26": "RH",
+    "armelle-m-sr34|2027-01-27": "RH",
+    "armelle-m-sr34|2027-01-28": "RH"
   }
 }
