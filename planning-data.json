@@ -1,6 +1,6 @@
 {
   "_format": "morpheus-planning",
-  "_exportedAt": "2026-12-18T18:21:20.385Z",
+  "_exportedAt": "2026-12-23T17:49:16.752Z",
   "config": {
     "team": "Morpheus Experience",
     "employees": [
@@ -28,7 +28,7 @@
       {
         "id": "armelle-m-sr34",
         "name": "Armelle M",
-        "contract": 12,
+        "contract": 10,
         "start": "2027-01-06"
       }
     ],
@@ -3205,7 +3205,7 @@
     "maxence|2027-01-08": {
       "role": "Game master",
       "s1s": "09:30",
-      "s1e": "17:30"
+      "s1e": "17:45"
     },
     "maxence|2027-01-09": {
       "role": "Bar",
@@ -3327,7 +3327,7 @@
     "maxence|2027-01-13": {
       "role": "Bar",
       "s1s": "13:30",
-      "s1e": "22:00"
+      "s1e": "17:30"
     },
     "maxence|2027-01-14": {
       "role": "Repos",
@@ -3336,7 +3336,7 @@
     "maxence|2027-01-15": {
       "role": "Game master",
       "s1s": "09:30",
-      "s1e": "19:30"
+      "s1e": "19:45"
     },
     "maxence|2027-01-16": {
       "role": "Bar",
@@ -3421,7 +3421,7 @@
       "_autoRest": true
     },
     "johan|2027-01-13": {
-      "role": "Game master",
+      "role": "Bar/GM",
       "s1s": "13:30",
       "s1e": "22:00"
     },
@@ -3556,7 +3556,7 @@
     },
     "johan|2027-01-20": {
       "role": "Game master",
-      "s1s": "17:30",
+      "s1s": "13:30",
       "s1e": "22:00"
     },
     "johan|2027-01-21": {
@@ -3611,7 +3611,7 @@
     "maxence|2027-01-30": {
       "role": "Bar",
       "s1s": "14:30",
-      "s1e": "23:45"
+      "s1e": "00:00"
     },
     "maxence|2027-01-31": {
       "role": "Bar/GM",
@@ -3726,8 +3726,8 @@
     },
     "johan|2027-01-30": {
       "role": "Game master",
-      "s1s": "15:30",
-      "s1e": "23:45"
+      "s1s": "13:30",
+      "s1e": "00:00"
     },
     "johan|2027-01-31": {
       "role": "Bar/GM",
@@ -3744,15 +3744,12 @@
       "_autoRest": true
     },
     "armelle-m-sr34|2027-01-07": {
-      "role": "Formation",
-      "s1s": "17:30",
-      "s1e": "21:30",
-      "s2s": "",
-      "s2e": ""
+      "role": "Repos",
+      "_autoRest": true
     },
     "armelle-m-sr34|2027-01-08": {
       "role": "Formation",
-      "s1s": "19:45",
+      "s1s": "17:45",
       "s1e": "23:45",
       "s2s": "",
       "s2e": ""
@@ -3763,7 +3760,7 @@
     },
     "armelle-m-sr34|2027-01-15": {
       "s1e": "23:45",
-      "s1s": "19:45",
+      "s1s": "17:45",
       "role": "Communication/ GM"
     },
     "armelle-m-sr34|2027-01-13": {
@@ -3784,9 +3781,8 @@
       "role": "Repos"
     },
     "armelle-m-sr34|2027-01-12": {
-      "role": "Formation",
-      "s1s": "17:30",
-      "s1e": "21:30"
+      "role": "Repos",
+      "_autoRest": true
     },
     "armelle-m-sr34|2027-01-11": {
       "_autoRest": true,
@@ -3806,15 +3802,12 @@
       "role": "Repos"
     },
     "armelle-m-sr34|2027-01-20": {
-      "role": "Communication/ GM",
-      "s1s": "13:30",
-      "s1e": "17:30",
-      "s2s": "",
-      "s2e": ""
+      "role": "Repos",
+      "_autoRest": true
     },
     "armelle-m-sr34|2027-01-22": {
       "role": "Communication/ GM",
-      "s2s": "19:45",
+      "s2s": "17:45",
       "s2e": "23:45"
     },
     "armelle-m-sr34|2027-01-23": {
@@ -3828,7 +3821,7 @@
     "armelle-m-sr34|2027-01-30": {
       "role": "Communication/ GM",
       "s1s": "09:30",
-      "s1e": "15:30"
+      "s1e": "13:30"
     },
     "armelle-m-sr34|2027-01-31": {
       "role": "Repos",
@@ -4120,6 +4113,9 @@
     "armelle-m-sr34|2027-01-25": "RH",
     "armelle-m-sr34|2027-01-26": "RH",
     "armelle-m-sr34|2027-01-27": "RH",
-    "armelle-m-sr34|2027-01-28": "RH"
+    "armelle-m-sr34|2027-01-28": "RH",
+    "armelle-m-sr34|2027-01-07": "RH",
+    "armelle-m-sr34|2027-01-12": "RH",
+    "armelle-m-sr34|2027-01-20": "RH"
   }
 }
