@@ -1,6 +1,6 @@
 {
   "_format": "morpheus-planning",
-  "_exportedAt": "2026-12-26T15:27:24.789Z",
+  "_exportedAt": "2026-12-28T13:22:32.783Z",
   "config": {
     "team": "Morpheus Experience",
     "employees": [
@@ -3847,7 +3847,16 @@
     "armelle-m-sr34|2027-01-28": {
       "_autoRest": true,
       "role": "Repos"
-    }
+    },
+    "damien|2027-03-20": {},
+    "damien|2027-03-21": {},
+    "damien|2027-04-26": {},
+    "damien|2027-04-27": {},
+    "damien|2027-04-28": {},
+    "damien|2027-04-29": {},
+    "damien|2027-04-30": {},
+    "damien|2027-05-01": {},
+    "damien|2027-05-02": {}
   },
   "absences": {
     "johan|2026-07-01": "AB",
@@ -4116,6 +4125,15 @@
     "armelle-m-sr34|2027-01-28": "RH",
     "armelle-m-sr34|2027-01-07": "RH",
     "armelle-m-sr34|2027-01-12": "RH",
-    "armelle-m-sr34|2027-01-20": "RH"
+    "armelle-m-sr34|2027-01-20": "RH",
+    "damien|2027-03-20": "CP",
+    "damien|2027-03-21": "CP",
+    "damien|2027-04-26": "CP",
+    "damien|2027-04-27": "CP",
+    "damien|2027-04-28": "CP",
+    "damien|2027-04-29": "CP",
+    "damien|2027-04-30": "CP",
+    "damien|2027-05-01": "CP",
+    "damien|2027-05-02": "CP"
   }
 }
