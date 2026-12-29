@@ -1,0 +1,4143 @@
+{
+  "_format": "morpheus-planning",
+  "_exportedAt": "2026-12-29T17:06:33.803Z",
+  "config": {
+    "team": "Morpheus Experience",
+    "employees": [
+      {
+        "id": "maxence",
+        "name": "Maxence T"
+      },
+      {
+        "id": "damien",
+        "name": "Damien J",
+        "contract": 30,
+        "start": "2026-07-13"
+      },
+      {
+        "id": "yousra",
+        "name": "Yousra K",
+        "contract": 20,
+        "start": "2026-07-23"
+      },
+      {
+        "id": "johan",
+        "name": "Johan M",
+        "contract": 0
+      },
+      {
+        "id": "armelle-m-sr34",
+        "name": "Armelle M",
+        "contract": 10,
+        "start": "2027-01-06"
+      }
+    ],
+    "roles": [
+      {
+        "name": "Game master",
+        "bg": "#E7DCF1",
+        "fg": "#4A3A63",
+        "br": "#CDBBE4"
+      },
+      {
+        "name": "Soutien",
+        "bg": "#DEEBD7",
+        "fg": "#3F5436",
+        "br": "#BFD6B2"
+      },
+      {
+        "name": "Bar",
+        "bg": "#F4E3BE",
+        "fg": "#6B5320",
+        "br": "#E4CD93"
+      },
+      {
+        "name": "Bar/GM",
+        "bg": "#D6E9E6",
+        "fg": "#2F5450",
+        "br": "#AFD4CE"
+      },
+      {
+        "name": "Repos",
+        "bg": "#EBD9DA",
+        "fg": "#6A4044",
+        "br": "#DBBCC0"
+      },
+      {
+        "name": "Formation",
+        "bg": "#DCE2EC",
+        "fg": "#3A4658",
+        "br": "#C0CAD9"
+      },
+      {
+        "name": "Créa-maintenance",
+        "bg": "#EFE0D2",
+        "fg": "#6A4B33",
+        "br": "#E0C7AE"
+      },
+      {
+        "name": "Communication/ GM",
+        "bg": "#E7DCF1",
+        "fg": "#4A3A63",
+        "br": "#CDBBE4"
+      }
+    ],
+    "codes": [
+      {
+        "code": "CP",
+        "label": "Congé payé",
+        "bg": "#DEEBD7",
+        "fg": "#3F5436",
+        "br": "#BFD6B2"
+      },
+      {
+        "code": "RTT",
+        "label": "RTT",
+        "bg": "#E7DCF1",
+        "fg": "#4A3A63",
+        "br": "#CDBBE4"
+      },
+      {
+        "code": "M",
+        "label": "Maladie ou maternité",
+        "bg": "#EBD9DA",
+        "fg": "#6A4044",
+        "br": "#DBBCC0"
+      },
+      {
+        "code": "RH",
+        "label": "Repos hebdomadaire",
+        "bg": "#DCE2EC",
+        "fg": "#3A4658",
+        "br": "#C0CAD9"
+      },
+      {
+        "code": "RC",
+        "label": "Repos compensateur",
+        "bg": "#D6E9E6",
+        "fg": "#2F5450",
+        "br": "#AFD4CE"
+      },
+      {
+        "code": "CEF",
+        "label": "Congé pour événement familial",
+        "bg": "#F4E3BE",
+        "fg": "#6B5320",
+        "br": "#E4CD93"
+      },
+      {
+        "code": "AB",
+        "label": "Absent",
+        "bg": "#EFE0D2",
+        "fg": "#6A4B33",
+        "br": "#E0C7AE"
+      }
+    ],
+    "github": {
+      "owner": "leconceptarium",
+      "repo": "morpheus-planning",
+      "branch": "main",
+      "path": "planning-data.json"
+    },
+    "editPin": "1309",
+    "weekTemplates": {
+      "maxence": [
+        {
+          "role": "Game master",
+          "s1s": "13:30",
+          "s1e": "22:00"
+        },
+        {
+          "role": "Bar",
+          "s2s": "13:30",
+          "s2e": "22:00"
+        },
+        {
+          "role": "Bar",
+          "s1s": "13:30",
+          "s1e": "22:00"
+        },
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Bar/Escape",
+          "s1s": "18:00",
+          "s1e": "23:45"
+        },
+        {
+          "role": "Bar",
+          "s1s": "15:30",
+          "s1e": "00:00"
+        },
+        {
+          "role": "Bar/Escape",
+          "s1s": "09:30",
+          "s1e": "15:45"
+        }
+      ],
+      "damien": [
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Game master",
+          "s1s": "13:30",
+          "s1e": "22:00"
+        },
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Game master",
+          "s1s": "13:30",
+          "s1e": "22:00"
+        },
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Game master",
+          "s1s": "17:30",
+          "s1e": "00:00"
+        },
+        {
+          "role": "Game master",
+          "s1s": "15:30",
+          "s1e": "22:00"
+        }
+      ],
+      "yousra": [
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Bar",
+          "s2s": "09:30",
+          "s2e": "18:00"
+        },
+        {
+          "role": "Bar",
+          "s1s": "09:45",
+          "s1e": "15:30"
+        },
+        {
+          "role": "Bar",
+          "s1s": "15:45",
+          "s1e": "21:30"
+        }
+      ],
+      "johan": [
+        {
+          "role": "Bar",
+          "s2s": "13:30",
+          "s2e": "22:00"
+        },
+        {
+          "role": "Repos"
+        },
+        {
+          "role": "Game master",
+          "s1s": "13:30",
+          "s1e": "22:00"
+        },
+        {
+          "role": "Bar",
+          "s1s": "13:30",
+          "s1e": "22:00"
+        },
+        {
+          "role": "Bar/Escape",
+          "s1s": "09:30",
+          "s1e": "15:30"
+        },
+        {
+          "role": "Game master",
+          "s1s": "09:45",
+          "s1e": "17:30"
+        },
+        {
+          "role": "Bar/Escape",
+          "s1s": "09:30",
+          "s1e": "15:30"
+        }
+      ]
+    },
+    "weeklyReferences": {
+      "damien|2026-10-26": {
+        "minutes": 1485,
+        "note": "fin de moi le 31"
+      }
+    }
+  },
+  "planning": {
+    "damien|2026-07-13": {
+      "role": "Créa-maintenance",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "13:30",
+      "s2e": "19:30"
+    },
+    "damien|2026-07-14": {
+      "role": "Créa-maintenance",
+      "s2s": "13:30",
+      "s2e": "19:30"
+    },
+    "damien|2026-07-16": {
+      "role": "Créa-maintenance",
+      "s2s": "",
+      "s2e": "",
+      "s1s": "10:30",
+      "s1e": "16:30"
+    },
+    "damien|2026-07-17": {
+      "role": "Repos"
+    },
+    "damien|2026-07-18": {
+      "role": "Repos"
+    },
+    "johan|2026-07-14": {
+      "role": "Repos"
+    },
+    "johan|2026-07-15": {
+      "role": "Repos"
+    },
+    "johan|2026-07-16": {
+      "role": "Repos"
+    },
+    "johan|2026-07-17": {
+      "role": "Repos"
+    },
+    "johan|2026-07-18": {
+      "role": "Repos"
+    },
+    "damien|2026-07-19": {
+      "role": "Game master",
+      "s1e": "",
+      "s1s": "",
+      "s2s": "16:00",
+      "s2e": "22:00"
+    },
+    "damien|2026-07-15": {
+      "role": "Créa-maintenance",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "13:30",
+      "s2e": "19:30"
+    },
+    "johan|2026-07-26": {
+      "role": "Formation",
+      "s1s": "11:30",
+      "s1e": "20:00"
+    },
+    "damien|2026-07-25": {
+      "role": "Créa-maintenance",
+      "s2e": "21:45",
+      "s2s": "13:30",
+      "s1s": "",
+      "s1e": ""
+    },
+    "damien|2026-07-24": {
+      "role": "Créa-maintenance",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "13:30",
+      "s2e": "20:00"
+    },
+    "damien|2026-07-20": {
+      "role": "Repos"
+    },
+    "damien|2026-07-21": {
+      "role": "Repos"
+    },
+    "damien|2026-07-22": {
+      "role": "Repos",
+      "s1s": "",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-07-23": {
+      "role": "Créa-maintenance",
+      "s2s": "13:30",
+      "s2e": "20:00"
+    },
+    "yousra|2026-07-26": {
+      "role": "Formation",
+      "s2s": "14:30",
+      "s2e": "20:00",
+      "s1s": "",
+      "s1e": ""
+    },
+    "damien|2026-07-26": {
+      "role": "Formation",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "11:30",
+      "s2e": "20:00"
+    },
+    "damien|2026-07-27": {
+      "role": "Repos"
+    },
+    "yousra|2026-07-27": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-01": {
+      "role": "Formation",
+      "s2s": "14:00",
+      "s2e": "21:30"
+    },
+    "yousra|2026-07-31": {
+      "role": "Créa-maintenance",
+      "s2s": "13:00",
+      "s2e": "18:00",
+      "s1s": "",
+      "s1e": ""
+    },
+    "damien|2026-08-02": {
+      "role": "Créa-maintenance",
+      "s2e": "18:00",
+      "s2s": "09:30"
+    },
+    "damien|2026-07-28": {
+      "role": "Repos"
+    },
+    "damien|2026-08-01": {
+      "role": "Formation",
+      "s2s": "13:30",
+      "s2e": "21:30"
+    },
+    "damien|2026-07-31": {
+      "role": "Créa-maintenance",
+      "s1s": "09:30",
+      "s1e": "11:45",
+      "s2s": "13:15",
+      "s2e": "18:00"
+    },
+    "damien|2026-07-29": {
+      "role": "Créa-maintenance",
+      "s2s": "13:30",
+      "s2e": "20:00"
+    },
+    "yousra|2026-07-29": {
+      "role": "Repos"
+    },
+    "yousra|2026-07-28": {
+      "role": "Repos"
+    },
+    "yousra|2026-07-30": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-02": {
+      "role": "Bar",
+      "s2s": "10:00",
+      "s2e": "19:15"
+    },
+    "damien|2026-08-08": {
+      "role": "Repos"
+    },
+    "extra-78ep|2026-07-26": {
+      "role": "Repos"
+    },
+    "extra-78ep|2026-08-01": {
+      "role": "Game master",
+      "s1s": "",
+      "s1e": ""
+    },
+    "extra-78ep|2026-08-02": {
+      "role": "Game master",
+      "s1s": "",
+      "s1e": ""
+    },
+    "maxence|2026-07-26": {
+      "role": "Formation",
+      "s2s": "11:30",
+      "s2e": "20:00"
+    },
+    "yousra|2026-07-24": {
+      "role": "Créa-maintenance",
+      "s2s": "13:30",
+      "s2e": "19:30"
+    },
+    "maxence|2026-07-25": {
+      "role": "Formation",
+      "s2s": "13:30",
+      "s2e": "21:45"
+    },
+    "damien|2026-07-30": {
+      "role": "Repos"
+    },
+    "damien|2026-08-03": {
+      "role": "Repos"
+    },
+    "damien|2026-08-04": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-04": {
+      "role": "Créa-maintenance",
+      "s2s": "12:00",
+      "s2e": "18:00"
+    },
+    "yousra|2026-08-05": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-06": {
+      "role": "Créa-maintenance",
+      "s2s": "12:00",
+      "s2e": "18:00"
+    },
+    "yousra|2026-08-07": {
+      "role": "Créa-maintenance",
+      "s2s": "12:00",
+      "s2e": "18:00"
+    },
+    "yousra|2026-08-08": {
+      "role": "Repos",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "",
+      "s2e": ""
+    },
+    "yousra|2026-08-09": {
+      "role": "Repos",
+      "s1s": "",
+      "s1e": ""
+    },
+    "damien|2026-08-05": {
+      "role": "Créa-maintenance",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "13:00",
+      "s2e": "20:45"
+    },
+    "damien|2026-08-06": {
+      "role": "Créa-maintenance",
+      "s2s": "12:00",
+      "s2e": "20:15"
+    },
+    "damien|2026-08-07": {
+      "role": "Créa-maintenance",
+      "s2e": "18:00",
+      "s2s": "12:00"
+    },
+    "yousra|2026-08-03": {
+      "role": "Repos"
+    },
+    "johan|2026-08-05": {
+      "role": "Repos"
+    },
+    "johan|2026-08-06": {
+      "role": "Repos"
+    },
+    "damien|2026-08-09": {
+      "role": "Créa-maintenance",
+      "s2e": "21:45",
+      "s2s": "15:45"
+    },
+    "yousra|2026-08-10": {
+      "role": "Repos",
+      "s2s": "",
+      "s2e": ""
+    },
+    "yousra|2026-08-12": {
+      "role": "Repos"
+    },
+    "damien|2026-08-10": {
+      "role": "Repos"
+    },
+    "johan|2026-08-10": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-11": {
+      "role": "Repos"
+    },
+    "damien|2026-08-11": {
+      "role": "Repos"
+    },
+    "damien|2026-08-12": {
+      "role": "Repos"
+    },
+    "johan|2026-08-13": {
+      "role": "Créa-maintenance",
+      "s2s": "10:00",
+      "s2e": "19:00"
+    },
+    "damien|2026-08-13": {
+      "role": "Créa-maintenance",
+      "s2s": "10:00",
+      "s2e": "18:00"
+    },
+    "johan|2026-08-14": {
+      "role": "Créa-maintenance",
+      "s1s": "09:30",
+      "s1e": "13:45"
+    },
+    "johan|2026-08-15": {
+      "role": "Bar",
+      "s1e": "15:30",
+      "s1s": "11:00"
+    },
+    "damien|2026-08-15": {
+      "role": "Bar/GM",
+      "s2s": "14:00",
+      "s2e": "21:30"
+    },
+    "yousra|2026-08-15": {
+      "role": "Bar",
+      "s1s": "14:00",
+      "s1e": "22:45"
+    },
+    "yousra|2026-08-16": {
+      "s1s": "09:30",
+      "s1e": "15:45",
+      "role": "Bar"
+    },
+    "yousra|2026-08-14": {
+      "role": "Créa-maintenance",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "15:00",
+      "s2e": "20:00"
+    },
+    "damien|2026-08-14": {
+      "s2s": "13:30",
+      "s2e": "22:00",
+      "role": "Formation"
+    },
+    "maxence|2026-08-14": {
+      "s2e": "22:00",
+      "s2s": "14:00",
+      "role": "Créa-maintenance"
+    },
+    "maxence|2026-08-15": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "00:00"
+    },
+    "damien|2026-08-16": {
+      "role": "Bar/GM",
+      "s2e": "21:45",
+      "s2s": "15:45"
+    },
+    "maxence|2026-08-16": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-08-17": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "21:45"
+    },
+    "maxence|2026-08-17": {
+      "role": "Game master",
+      "s1s": "",
+      "s2e": "22:00",
+      "s2s": "13:30"
+    },
+    "johan|2026-08-18": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-08-19": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-08-20": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-08-21": {
+      "role": "Game master",
+      "s2s": "09:30",
+      "s2e": "17:45"
+    },
+    "maxence|2026-08-18": {
+      "role": "Repos",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-08-21": {
+      "role": "Game master",
+      "s2s": "17:45",
+      "s2e": "00:00"
+    },
+    "johan|2026-08-22": {
+      "role": "Repos"
+    },
+    "johan|2026-08-23": {
+      "role": "Repos"
+    },
+    "damien|2026-08-22": {
+      "role": "Bar/GM",
+      "s2e": "00:00",
+      "s2s": "15:45"
+    },
+    "maxence|2026-08-22": {
+      "role": "Game master",
+      "s2s": "09:30",
+      "s2e": "00:00"
+    },
+    "maxence|2026-08-19": {
+      "role": "Game master",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-08-20": {
+      "s2s": "13:30",
+      "s2e": "22:00",
+      "role": "Game master"
+    },
+    "maxence|2026-08-21": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "00:00"
+    },
+    "yousra|2026-08-18": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-19": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-20": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-21": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-22": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "15:45"
+    },
+    "yousra|2026-08-23": {
+      "role": "Bar",
+      "s2s": "15:45",
+      "s2e": "21:15"
+    },
+    "damien|2026-08-23": {
+      "role": "Game master",
+      "s2e": "20:00",
+      "s2s": "13:00"
+    },
+    "maxence|2026-08-23": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "damien|2026-08-20": {
+      "role": "Repos"
+    },
+    "damien|2026-08-19": {
+      "role": "Repos"
+    },
+    "damien|2026-08-18": {
+      "role": "Game master",
+      "s2e": "22:00",
+      "s2s": "13:30"
+    },
+    "johan|2026-08-25": {
+      "role": "Game master",
+      "s2s": "13:30",
+      "s2e": "21:45"
+    },
+    "johan|2026-08-24": {
+      "s2s": "13:30",
+      "s2e": "22:00",
+      "role": "Bar"
+    },
+    "johan|2026-08-26": {
+      "role": "Repos"
+    },
+    "johan|2026-08-30": {
+      "role": "Bar",
+      "s2s": "15:45",
+      "s2e": "22:00"
+    },
+    "johan|2026-08-29": {
+      "role": "Bar",
+      "s2s": "13:45",
+      "s2e": "23:45"
+    },
+    "johan|2026-08-28": {
+      "role": "Bar",
+      "s2s": "18:45",
+      "s2e": "00:00"
+    },
+    "johan|2026-08-27": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-08-24": {
+      "role": "Game master",
+      "s2s": "13:30",
+      "s2e": "21:45"
+    },
+    "maxence|2026-08-25": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-08-26": {
+      "role": "Bar/GM",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "damien|2026-08-28": {
+      "role": "Bar/GM",
+      "s2s": "09:30",
+      "s2e": "18:45"
+    },
+    "damien|2026-08-29": {
+      "role": "Game master",
+      "s2s": "17:30",
+      "s2e": "23:30"
+    },
+    "damien|2026-08-30": {
+      "role": "Game master",
+      "s2e": "15:45",
+      "s2s": "09:30"
+    },
+    "yousra|2026-08-29": {
+      "role": "Bar",
+      "s2s": "19:00",
+      "s2e": "00:30"
+    },
+    "maxence|2026-08-29": {
+      "role": "Bar/GM",
+      "s2s": "13:45",
+      "s2e": "00:00"
+    },
+    "yousra|2026-08-30": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "15:45"
+    },
+    "maxence|2026-08-30": {
+      "s2e": "22:00",
+      "s2s": "15:45",
+      "role": "Game master"
+    },
+    "yousra|2026-08-28": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "17:45"
+    },
+    "damien|2026-08-26": {
+      "role": "Bar/GM",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "damien|2026-08-24": {
+      "role": "Repos"
+    },
+    "damien|2026-08-25": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-24": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-25": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-26": {
+      "role": "Repos"
+    },
+    "yousra|2026-08-27": {
+      "role": "Repos"
+    },
+    "damien|2026-08-27": {
+      "role": "Repos"
+    },
+    "maxence|2026-08-27": {
+      "s2s": "13:30",
+      "s2e": "22:00",
+      "role": "Game master"
+    },
+    "maxence|2026-08-28": {
+      "role": "Game master",
+      "s2s": "17:45",
+      "s2e": "00:00"
+    },
+    "johan|2026-08-31": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "damien|2026-08-17": {
+      "role": "Repos"
+    },
+    "maxence|2026-08-31": {
+      "role": "Repos",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-08-31": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-08-13": {
+      "role": "Repos"
+    },
+    "johan|2026-08-16": {
+      "role": "Repos"
+    },
+    "johan|2026-08-12": {
+      "role": "Repos"
+    },
+    "johan|2026-08-11": {
+      "role": "Repos"
+    },
+    "maxence|2026-08-13": {
+      "role": "Créa-maintenance",
+      "s2s": "10:00",
+      "s2e": "19:00"
+    },
+    "maxence|2026-08-12": {
+      "role": "Repos"
+    },
+    "maxence|2026-08-11": {
+      "role": "Repos"
+    },
+    "maxence|2026-08-10": {
+      "role": "Repos"
+    },
+    "johan|2026-08-17": {
+      "role": "Repos"
+    },
+    "maxence|2026-09-01": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-09-01": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-08-31": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2026-09-06": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "yousra|2026-09-06": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "maxence|2026-09-06": {
+      "role": "Bar",
+      "s1s": "15:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-09-06": {
+      "role": "Game master",
+      "s1s": "15:45",
+      "s1e": "21:00"
+    },
+    "maxence|2026-09-05": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:30"
+    },
+    "damien|2026-09-05": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "yousra|2026-09-05": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "damien|2026-09-02": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:30"
+    },
+    "damien|2026-09-03": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "21:30"
+    },
+    "damien|2026-09-04": {
+      "role": "Game master",
+      "s1s": "19:45",
+      "s1e": "00:00"
+    },
+    "maxence|2026-09-02": {
+      "role": "Bar",
+      "s1s": "14:30",
+      "s1e": "21:30"
+    },
+    "yousra|2026-09-02": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-03": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "21:00"
+    },
+    "yousra|2026-09-04": {
+      "role": "Bar",
+      "s1s": "19:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-09-03": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-04": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "19:45"
+    },
+    "maxence|2026-09-07": {
+      "role": "Bar/GM",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-09-07": {
+      "role": "Bar/GM",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-09-08": {
+      "role": "Bar/GM",
+      "s1e": "22:00",
+      "s1s": "13:30"
+    },
+    "maxence|2026-09-08": {
+      "role": "Bar/GM",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-09": {
+      "role": "Bar/GM",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-09-09": {
+      "role": "Bar/GM",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-09-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-08": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-08": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-09": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-09": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-12": {
+      "role": "Bar",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "yousra|2026-09-13": {
+      "role": "Bar",
+      "s1s": "18:00",
+      "s1e": "20:00"
+    },
+    "yousra|2026-09-11": {
+      "role": "Bar",
+      "s1s": "17:45",
+      "s1e": "23:00"
+    },
+    "maxence|2026-09-11": {
+      "role": "Bar/GM",
+      "s1e": "17:30",
+      "s1s": "09:30"
+    },
+    "maxence|2026-09-12": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "maxence|2026-09-13": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "19:30"
+    },
+    "yousra|2026-09-10": {
+      "role": "Bar",
+      "s1s": "17:30",
+      "s1e": "21:45"
+    },
+    "damien|2026-09-12": {
+      "role": "Bar/GM",
+      "s1e": "00:00",
+      "s1s": "14:00"
+    },
+    "maxence|2026-09-10": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-09-10": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-11": {
+      "role": "Bar/GM",
+      "s1s": "14:00",
+      "s1e": "00:00"
+    },
+    "damien|2026-09-13": {
+      "role": "Bar/GM",
+      "s1s": "12:30",
+      "s1e": "22:30"
+    },
+    "maxence|2026-09-14": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-09-14": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-09-14": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-18": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "17:45"
+    },
+    "yousra|2026-09-20": {
+      "role": "Bar",
+      "s1s": "11:00",
+      "s1e": "15:30"
+    },
+    "johan|2026-09-19": {
+      "role": "Game master",
+      "s1e": "15:30",
+      "s1s": "09:30"
+    },
+    "johan|2026-09-15": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-09-16": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-09-17": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-18": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "23:45"
+    },
+    "maxence|2026-09-20": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-15": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-16": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-17": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-19": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "16:30"
+    },
+    "yousra|2026-09-15": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-17": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-16": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-15": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-16": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-17": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-18": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "00:00"
+    },
+    "damien|2026-09-19": {
+      "role": "Game master",
+      "s1e": "00:00",
+      "s1s": "15:30"
+    },
+    "yousra|2026-09-19": {
+      "role": "Bar",
+      "s1s": "16:30",
+      "s1e": "00:00"
+    },
+    "damien|2026-09-20": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "20:00"
+    },
+    "johan|2026-09-25": {
+      "role": "Bar/GM",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "johan|2026-09-24": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-09-23": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-23": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-24": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-25": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "17:30"
+    },
+    "yousra|2026-09-25": {
+      "role": "Bar",
+      "s1e": "00:00",
+      "s1s": "16:30"
+    },
+    "yousra|2026-09-26": {
+      "role": "Bar",
+      "s1s": "10:00",
+      "s1e": "15:30"
+    },
+    "yousra|2026-09-27": {
+      "role": "Bar",
+      "s1s": "14:45",
+      "s1e": "21:45"
+    },
+    "maxence|2026-09-21": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-22": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-09-21": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "18:45"
+    },
+    "damien|2026-09-22": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "damien|2026-09-23": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-23": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-22": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-21": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-24": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-24": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-26": {
+      "role": "Game master",
+      "s1e": "23:45",
+      "s1s": "15:30"
+    },
+    "damien|2026-09-25": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-09-26": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "damien|2026-09-27": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "maxence|2026-09-27": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "15:00"
+    },
+    "johan|2026-09-29": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-09-30": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-29": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-09-30": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-09-29": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-29": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-09-30": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-30": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-09-28": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-09-28": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-09-28": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-10-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-02": {
+      "role": "Game master",
+      "s1e": "23:45",
+      "s1s": "15:30"
+    },
+    "damien|2026-10-03": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-10-04": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "yousra|2026-10-02": {
+      "role": "Bar",
+      "s1s": "10:00",
+      "s1e": "15:00"
+    },
+    "yousra|2026-10-03": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:00"
+    },
+    "yousra|2026-10-04": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:00"
+    },
+    "maxence|2026-10-02": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-10-03": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-10-04": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-10-08": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-10-05": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-06": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-10-07": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-08": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-10-09": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-10-10": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-10-11": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-10-05": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-10-06": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-08": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-09": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-10-10": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-10-11": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "yousra|2026-10-05": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-06": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-09": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "18:00"
+    },
+    "yousra|2026-10-10": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:30"
+    },
+    "yousra|2026-10-11": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "15:15"
+    },
+    "johan|2026-10-06": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-07": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-08": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-10-27": {},
+    "yousra|2026-10-28": {},
+    "damien|2026-12-04": {
+      "role": "",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-05": {},
+    "damien|2026-12-06": {},
+    "maxence|2026-10-12": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-13": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-10-14": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-15": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-16": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-10-17": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-10-18": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-10-12": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-10-13": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-14": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-15": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-16": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-10-17": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-10-18": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "yousra|2026-10-12": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-13": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-14": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-15": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-16": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "18:00"
+    },
+    "yousra|2026-10-17": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:30"
+    },
+    "yousra|2026-10-18": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "15:15"
+    },
+    "johan|2026-10-13": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-14": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-15": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-19": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-20": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-10-21": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-22": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-23": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-10-24": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-10-25": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "22:00"
+    },
+    "damien|2026-10-19": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "damien|2026-10-20": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-21": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-22": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-23": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-10-24": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-10-25": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "yousra|2026-10-19": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-20": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-21": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-22": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-23": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "18:00"
+    },
+    "yousra|2026-10-24": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "yousra|2026-10-25": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "15:15"
+    },
+    "johan|2026-10-20": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-21": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-22": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-26": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-27": {
+      "role": "Bar/GM",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-10-28": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-29": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-10-30": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "maxence|2026-10-31": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:30",
+      "s2e": "00:00",
+      "s2s": "22:00"
+    },
+    "maxence|2026-11-01": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "13:30"
+    },
+    "damien|2026-10-26": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "21:45"
+    },
+    "damien|2026-10-28": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-29": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-30": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-10-31": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-11-01": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "22:00"
+    },
+    "yousra|2026-10-26": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-27": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-29": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-10-30": {
+      "role": "Bar",
+      "s2s": "",
+      "s2e": "",
+      "s1s": "16:30",
+      "s1e": "22:15"
+    },
+    "yousra|2026-10-31": {
+      "role": "Bar",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "16:30",
+      "s2e": "22:15"
+    },
+    "yousra|2026-11-01": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-28": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-29": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-10-30": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "16:30",
+      "s2s": "22:00",
+      "s2e": "00:00"
+    },
+    "johan|2026-10-31": {
+      "role": "Bar/GM",
+      "s2s": "",
+      "s2e": "",
+      "s1s": "09:30",
+      "s1e": "16:30"
+    },
+    "johan|2026-11-01": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "13:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "maxence|2026-11-02": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-03": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-11-02": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-11-03": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-04": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-05": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-11-06": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-11-07": {
+      "role": "Bar",
+      "s1s": "18:15",
+      "s1e": "00:00"
+    },
+    "maxence|2026-11-08": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "damien|2026-11-02": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-03": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-04": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-11-05": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-11-06": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "23:45"
+    },
+    "damien|2026-11-07": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "damien|2026-11-08": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-11-02": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-03": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-04": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-05": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-06": {
+      "role": "Bar",
+      "s2s": "15:30",
+      "s2e": "00:00"
+    },
+    "yousra|2026-11-07": {
+      "role": "Bar",
+      "s1s": "11:00",
+      "s1e": "15:30"
+    },
+    "yousra|2026-11-08": {
+      "role": "Bar",
+      "s1s": "15:45",
+      "s1e": "21:30"
+    },
+    "johan|2026-11-04": {
+      "role": "Repos",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "",
+      "s2e": "",
+      "_autoRest": true
+    },
+    "johan|2026-11-05": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-06": {
+      "role": "Bar/GM",
+      "s1s": "15:00",
+      "s1e": "00:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "johan|2026-11-07": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "15:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "johan|2026-11-08": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "17:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "maxence|2026-11-09": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-10": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-11-11": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-12": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-13": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "13:45"
+    },
+    "maxence|2026-11-14": {
+      "role": "Bar",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-11-15": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "damien|2026-11-09": {
+      "role": "Créa-maintenance",
+      "s1s": "14:00",
+      "s1e": "18:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-11-10": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-11": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-12": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-13": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "23:45"
+    },
+    "damien|2026-11-14": {
+      "role": "Game master",
+      "s1s": "15:45",
+      "s1e": "23:45"
+    },
+    "damien|2026-11-15": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "21:45"
+    },
+    "yousra|2026-11-09": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-10": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-11": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-12": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-13": {
+      "role": "Bar",
+      "s2s": "15:30",
+      "s2e": "00:00"
+    },
+    "yousra|2026-11-14": {
+      "role": "Bar",
+      "s1s": "11:00",
+      "s1e": "15:30"
+    },
+    "yousra|2026-11-15": {
+      "role": "Bar",
+      "s1s": "14:30",
+      "s1e": "21:30"
+    },
+    "johan|2026-11-09": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-11-10": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-11": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-12": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-13": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "johan|2026-11-14": {
+      "role": "Game master",
+      "s1s": "09:45",
+      "s1e": "15:30"
+    },
+    "johan|2026-11-15": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "14:30"
+    },
+    "maxence|2026-11-16": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-17": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-11-18": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-19": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-20": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "13:45"
+    },
+    "maxence|2026-11-21": {
+      "role": "Bar",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-11-22": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "14:30"
+    },
+    "damien|2026-11-16": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-17": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-18": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-19": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-20": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "23:45"
+    },
+    "damien|2026-11-21": {
+      "role": "Game master",
+      "s1s": "14:30",
+      "s1e": "00:00"
+    },
+    "damien|2026-11-22": {
+      "role": "Game master",
+      "s1s": "12:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-11-16": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-17": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-18": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-19": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-20": {
+      "role": "Bar",
+      "s2s": "15:30",
+      "s2e": "00:00"
+    },
+    "yousra|2026-11-21": {
+      "role": "Bar",
+      "s1s": "11:00",
+      "s1e": "15:30"
+    },
+    "yousra|2026-11-22": {
+      "role": "Bar",
+      "s1s": "14:30",
+      "s1e": "21:30"
+    },
+    "johan|2026-11-16": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-11-17": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-18": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-19": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-20": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "johan|2026-11-21": {
+      "role": "Game master",
+      "s1s": "09:45",
+      "s1e": "16:00"
+    },
+    "johan|2026-11-22": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "12:30"
+    },
+    "maxence|2026-11-23": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-24": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-11-25": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-26": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-11-27": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "maxence|2026-11-28": {
+      "role": "Bar",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-11-29": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "14:30"
+    },
+    "damien|2026-11-23": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-24": {
+      "role": "Game master",
+      "s1s": "14:30",
+      "s1e": "19:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-11-25": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-26": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-11-27": {
+      "role": "Game master",
+      "s1s": "15:45",
+      "s1e": "00:00"
+    },
+    "damien|2026-11-28": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-11-29": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "yousra|2026-11-23": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-24": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-25": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-26": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-11-27": {
+      "role": "Bar",
+      "s2s": "15:30",
+      "s2e": "00:00"
+    },
+    "yousra|2026-11-28": {
+      "role": "Bar",
+      "s1s": "11:00",
+      "s1e": "15:30"
+    },
+    "yousra|2026-11-29": {
+      "role": "Bar",
+      "s1s": "14:30",
+      "s1e": "21:30"
+    },
+    "johan|2026-11-23": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-11-24": {
+      "role": "Game master",
+      "s1s": "19:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-25": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-26": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-11-27": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "johan|2026-11-28": {
+      "role": "Game master",
+      "s1s": "09:45",
+      "s1e": "15:30"
+    },
+    "johan|2026-11-29": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "13:30"
+    },
+    "johan|2026-10-27": {
+      "role": "Game master",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "",
+      "s2e": ""
+    },
+    "maxence|2026-12-04": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "maxence|2026-12-05": {
+      "role": "Bar/GM",
+      "s2s": "",
+      "s2e": "",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-12-06": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2026-12-04": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "23:45"
+    },
+    "johan|2026-12-05": {
+      "role": "Game master",
+      "s2e": "",
+      "s2s": "",
+      "s1s": "13:30",
+      "s1e": "23:45"
+    },
+    "johan|2026-12-06": {
+      "role": "Game master",
+      "s2e": "21:45",
+      "s2s": "09:30"
+    },
+    "yousra|2026-12-05": {
+      "role": "Bar",
+      "s1s": "10:00",
+      "s1e": "15:30"
+    },
+    "yousra|2026-12-06": {
+      "role": "Bar",
+      "s1e": "21:45",
+      "s1s": "15:30"
+    },
+    "yousra|2026-12-04": {
+      "role": "Bar",
+      "s1s": "16:00",
+      "s1e": "23:00"
+    },
+    "maxence|2026-11-30": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "maxence|2026-12-01": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "21:45"
+    },
+    "maxence|2026-12-02": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-12-03": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-11-30": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-02": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-03": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "yousra|2026-11-30": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-02": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-03": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2026-11-30": {
+      "role": "Repos",
+      "s2s": "",
+      "s2e": "",
+      "s1s": "",
+      "s1e": "",
+      "_autoRest": true
+    },
+    "johan|2026-12-01": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "21:45"
+    },
+    "johan|2026-12-02": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "21:45"
+    },
+    "johan|2026-12-03": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-12-07": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-12-08": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-12-09": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-12-10": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-12-11": {
+      "role": "Bar/GM",
+      "s1s": "18:00",
+      "s1e": "00:00"
+    },
+    "maxence|2026-12-12": {
+      "role": "Bar",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "maxence|2026-12-13": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:00"
+    },
+    "damien|2026-12-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-08": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "21:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-09": {
+      "role": "Game master",
+      "s1e": "21:45",
+      "s1s": "15:45"
+    },
+    "damien|2026-12-10": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-11": {
+      "role": "Repos",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-12": {
+      "role": "Game master",
+      "s1s": "15:45",
+      "s1e": "23:45"
+    },
+    "damien|2026-12-13": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "21:45"
+    },
+    "yousra|2026-12-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-08": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-09": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-10": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-11": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "18:00"
+    },
+    "yousra|2026-12-12": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:30"
+    },
+    "yousra|2026-12-13": {
+      "role": "Bar",
+      "s1s": "15:00",
+      "s1e": "21:30"
+    },
+    "johan|2026-12-07": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-12-08": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-12-09": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "15:30"
+    },
+    "johan|2026-12-10": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-12-11": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "johan|2026-12-12": {
+      "role": "Game master",
+      "s1s": "09:45",
+      "s1e": "15:45"
+    },
+    "johan|2026-12-13": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "13:45"
+    },
+    "maxence|2026-12-14": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-12-15": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-12-16": {
+      "role": "Bar",
+      "s1s": "11:00",
+      "s1e": "22:00"
+    },
+    "maxence|2026-12-17": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "maxence|2026-12-18": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "23:45"
+    },
+    "maxence|2026-12-19": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-12-20": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "14:45"
+    },
+    "damien|2026-12-14": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-15": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-16": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "18:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-17": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "17:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-18": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-19": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "00:00"
+    },
+    "damien|2026-12-20": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-12-14": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-15": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-16": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-17": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-18": {
+      "role": "Bar",
+      "s2s": "09:30",
+      "s2e": "15:45"
+    },
+    "yousra|2026-12-19": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "17:30"
+    },
+    "yousra|2026-12-20": {
+      "role": "Bar",
+      "s1s": "14:45",
+      "s1e": "21:30"
+    },
+    "johan|2026-12-14": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-12-15": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2026-12-16": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-12-17": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-12-18": {
+      "role": "Bar/GM",
+      "s1s": "15:45",
+      "s1e": "00:00"
+    },
+    "johan|2026-12-19": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "00:00"
+    },
+    "johan|2026-12-20": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "maxence|2026-12-21": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-12-22": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2026-12-23": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-12-24": {
+      "role": "Game master",
+      "s1s": "11:30",
+      "s1e": "18:00"
+    },
+    "maxence|2026-12-25": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-12-26": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "19:30"
+    },
+    "maxence|2026-12-27": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "damien|2026-12-21": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-22": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-23": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-24": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-25": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "23:45"
+    },
+    "damien|2026-12-26": {
+      "role": "Game master",
+      "s1s": "19:30",
+      "s1e": "23:45"
+    },
+    "damien|2026-12-27": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "22:00"
+    },
+    "yousra|2026-12-21": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-22": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-23": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-24": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-25": {
+      "role": "Bar",
+      "s2s": "13:45",
+      "s2e": "23:45"
+    },
+    "yousra|2026-12-26": {
+      "role": "Bar",
+      "s1s": "19:30",
+      "s1e": "23:45"
+    },
+    "yousra|2026-12-27": {
+      "role": "Bar",
+      "s1s": "15:45",
+      "s1e": "21:30"
+    },
+    "johan|2026-12-21": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-12-22": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "21:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "johan|2026-12-23": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2026-12-24": {
+      "role": "Bar",
+      "s1s": "11:30",
+      "s1e": "18:00"
+    },
+    "johan|2026-12-25": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2026-12-26": {
+      "role": "Game master",
+      "s1s": "09:45",
+      "s1e": "19:30"
+    },
+    "johan|2026-12-27": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "13:45"
+    },
+    "maxence|2026-12-28": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2026-12-29": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2026-12-30": {
+      "role": "Bar",
+      "s1s": "11:30",
+      "s1e": "13:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "maxence|2026-12-31": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "22:00"
+    },
+    "maxence|2027-01-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2027-01-02": {
+      "role": "Bar",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "maxence|2027-01-03": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "damien|2026-12-28": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2026-12-29": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "19:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-30": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "20:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2026-12-31": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-02": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "damien|2027-01-03": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "yousra|2026-12-28": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-29": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2026-12-30": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "21:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "yousra|2026-12-31": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-02": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:30"
+    },
+    "yousra|2027-01-03": {
+      "role": "Bar",
+      "s1s": "15:45",
+      "s1e": "21:45"
+    },
+    "johan|2026-12-28": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2026-12-29": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "20:00"
+    },
+    "johan|2026-12-30": {
+      "role": "Game master",
+      "s1s": "11:30",
+      "s1e": "17:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "johan|2026-12-31": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "22:00"
+    },
+    "johan|2027-01-01": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2027-01-02": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "johan|2027-01-03": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "13:30"
+    },
+    "maxence|2027-01-04": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2027-01-05": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2027-01-06": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2027-01-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2027-01-08": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "17:45"
+    },
+    "maxence|2027-01-09": {
+      "role": "Bar",
+      "s1s": "15:45",
+      "s1e": "00:00"
+    },
+    "maxence|2027-01-10": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "damien|2027-01-04": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-05": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2027-01-06": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-07": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2027-01-08": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-09": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "00:00"
+    },
+    "damien|2027-01-10": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "22:00"
+    },
+    "yousra|2027-01-04": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-05": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-06": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-08": {
+      "role": "Bar",
+      "s2s": "09:45",
+      "s2e": "18:00"
+    },
+    "yousra|2027-01-09": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:45"
+    },
+    "yousra|2027-01-10": {
+      "role": "Bar",
+      "s1s": "15:45",
+      "s1e": "21:30"
+    },
+    "johan|2027-01-04": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2027-01-05": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2027-01-06": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2027-01-07": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2027-01-08": {
+      "role": "Bar/GM",
+      "s1s": "17:30",
+      "s1e": "00:00"
+    },
+    "johan|2027-01-09": {
+      "role": "Game master",
+      "s1s": "09:45",
+      "s1e": "17:30"
+    },
+    "johan|2027-01-10": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "maxence|2027-01-11": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2027-01-12": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2027-01-13": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "17:30"
+    },
+    "maxence|2027-01-14": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2027-01-15": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "19:45"
+    },
+    "maxence|2027-01-16": {
+      "role": "Bar",
+      "s1s": "15:30",
+      "s1e": "00:00"
+    },
+    "maxence|2027-01-17": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "damien|2027-01-11": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-12": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2027-01-13": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-14": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2027-01-15": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-16": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "00:00"
+    },
+    "damien|2027-01-17": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "22:00"
+    },
+    "yousra|2027-01-11": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-12": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-13": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-14": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-15": {
+      "role": "Bar",
+      "s2s": "09:45",
+      "s2e": "18:00"
+    },
+    "yousra|2027-01-16": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:30"
+    },
+    "yousra|2027-01-17": {
+      "role": "Bar",
+      "s1s": "15:45",
+      "s1e": "21:45"
+    },
+    "johan|2027-01-11": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2027-01-12": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2027-01-13": {
+      "role": "Bar/GM",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2027-01-14": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2027-01-15": {
+      "role": "Bar",
+      "s1s": "18:00",
+      "s1e": "00:00"
+    },
+    "johan|2027-01-16": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "17:30"
+    },
+    "johan|2027-01-17": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "maxence|2027-01-18": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2027-01-19": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2027-01-20": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2027-01-21": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2027-01-22": {
+      "role": "Bar",
+      "s1s": "18:00",
+      "s1e": "00:00"
+    },
+    "maxence|2027-01-23": {
+      "role": "Bar",
+      "s1s": "15:45",
+      "s1e": "00:00"
+    },
+    "maxence|2027-01-24": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "15:45"
+    },
+    "damien|2027-01-18": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-19": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "damien|2027-01-20": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-21": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "17:45"
+    },
+    "damien|2027-01-22": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "13:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2027-01-23": {
+      "role": "Game master",
+      "s1s": "17:30",
+      "s1e": "00:00"
+    },
+    "damien|2027-01-24": {
+      "role": "Game master",
+      "s1s": "15:30",
+      "s1e": "22:00"
+    },
+    "yousra|2027-01-18": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-19": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-20": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-21": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-22": {
+      "role": "Bar",
+      "s2s": "09:45",
+      "s2e": "18:00"
+    },
+    "yousra|2027-01-23": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "15:45"
+    },
+    "yousra|2027-01-24": {
+      "role": "Bar",
+      "s1s": "15:45",
+      "s1e": "21:30"
+    },
+    "johan|2027-01-18": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2027-01-19": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2027-01-20": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2027-01-21": {
+      "role": "Bar",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "johan|2027-01-22": {
+      "role": "Game master",
+      "s1s": "13:45",
+      "s1e": "19:45"
+    },
+    "johan|2027-01-23": {
+      "role": "Game master",
+      "s1s": "09:45",
+      "s1e": "17:30"
+    },
+    "johan|2027-01-24": {
+      "role": "Game master",
+      "s1s": "09:30",
+      "s1e": "15:30"
+    },
+    "maxence|2027-01-25": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00"
+    },
+    "maxence|2027-01-26": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "maxence|2027-01-27": {
+      "role": "Repos",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "",
+      "s2e": "",
+      "_autoRest": true
+    },
+    "maxence|2027-01-28": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "maxence|2027-01-29": {
+      "role": "Bar",
+      "s1s": "17:30",
+      "s1e": "00:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "maxence|2027-01-30": {
+      "role": "Bar",
+      "s1s": "14:30",
+      "s1e": "00:00"
+    },
+    "maxence|2027-01-31": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "21:30"
+    },
+    "damien|2027-01-25": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "damien|2027-01-26": {
+      "role": "Repos",
+      "s1s": "",
+      "s1e": "",
+      "s2s": "",
+      "s2e": "",
+      "_autoRest": true
+    },
+    "damien|2027-01-27": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2027-01-28": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2027-01-29": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "17:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "damien|2027-01-30": {
+      "role": "Bar",
+      "s1s": "09:30",
+      "s1e": "14:30"
+    },
+    "damien|2027-01-31": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-25": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-26": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-27": {
+      "role": "Bar",
+      "s1s": "14:00",
+      "s1e": "21:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "yousra|2027-01-28": {
+      "role": "Bar",
+      "s1s": "13:45",
+      "s1e": "21:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "yousra|2027-01-29": {
+      "role": "Bar",
+      "s1s": "09:45",
+      "s1e": "14:30",
+      "s2s": "",
+      "s2e": ""
+    },
+    "yousra|2027-01-30": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "yousra|2027-01-31": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2027-01-25": {
+      "role": "Bar",
+      "s2s": "13:30",
+      "s2e": "22:00"
+    },
+    "johan|2027-01-26": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "22:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "johan|2027-01-27": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2027-01-28": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "johan|2027-01-29": {
+      "role": "Game master",
+      "s1s": "19:30",
+      "s1e": "00:00",
+      "s2s": "",
+      "s2e": ""
+    },
+    "johan|2027-01-30": {
+      "role": "Game master",
+      "s1s": "13:30",
+      "s1e": "00:00"
+    },
+    "johan|2027-01-31": {
+      "role": "Bar/GM",
+      "s1s": "09:30",
+      "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-06": {
+      "role": "Formation",
+      "s1s": "17:30",
+      "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-09": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-07": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-08": {
+      "role": "Formation",
+      "s1s": "17:45",
+      "s1e": "23:45",
+      "s2s": "",
+      "s2e": ""
+    },
+    "armelle-m-sr34|2027-01-10": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-15": {
+      "s1e": "23:45",
+      "s1s": "17:45",
+      "role": "Communication/ GM"
+    },
+    "armelle-m-sr34|2027-01-13": {
+      "role": "Communication/ GM",
+      "s1s": "17:30",
+      "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-14": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-16": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-17": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-12": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-11": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-21": {
+      "role": "Communication/ GM",
+      "s1s": "17:30",
+      "s1e": "21:30"
+    },
+    "armelle-m-sr34|2027-01-18": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-19": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-20": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-22": {
+      "role": "Communication/ GM",
+      "s2s": "17:45",
+      "s2e": "23:45"
+    },
+    "armelle-m-sr34|2027-01-23": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-24": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-30": {
+      "role": "Communication/ GM",
+      "s1s": "09:30",
+      "s1e": "13:30"
+    },
+    "armelle-m-sr34|2027-01-31": {
+      "role": "Repos",
+      "_autoRest": true
+    },
+    "armelle-m-sr34|2027-01-29": {
+      "role": "Communication/ GM",
+      "s1s": "13:30",
+      "s1e": "19:30"
+    },
+    "armelle-m-sr34|2027-01-25": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-26": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-27": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "armelle-m-sr34|2027-01-28": {
+      "_autoRest": true,
+      "role": "Repos"
+    },
+    "damien|2027-03-20": {},
+    "damien|2027-03-21": {},
+    "damien|2027-04-26": {},
+    "damien|2027-04-27": {},
+    "damien|2027-04-28": {},
+    "damien|2027-04-29": {},
+    "damien|2027-04-30": {},
+    "damien|2027-05-01": {},
+    "damien|2027-05-02": {}
+  },
+  "absences": {
+    "johan|2026-07-01": "AB",
+    "johan|2026-07-02": "AB",
+    "johan|2026-07-03": "AB",
+    "johan|2026-07-04": "AB",
+    "johan|2026-07-05": "AB",
+    "johan|2026-07-08": "AB",
+    "johan|2026-07-09": "AB",
+    "johan|2026-07-10": "AB",
+    "johan|2026-07-14": "AB",
+    "johan|2026-07-15": "AB",
+    "johan|2026-07-16": "AB",
+    "johan|2026-07-17": "AB",
+    "johan|2026-07-18": "AB",
+    "damien|2026-07-18": "RH",
+    "damien|2026-07-17": "RH",
+    "damien|2026-07-19": "RH",
+    "johan|2026-07-22": "AB",
+    "johan|2026-07-23": "AB",
+    "johan|2026-07-24": "AB",
+    "johan|2026-07-25": "AB",
+    "johan|2026-07-31": "AB",
+    "johan|2026-07-30": "AB",
+    "johan|2026-07-29": "AB",
+    "damien|2026-08-08": "RC",
+    "damien|2026-07-20": "RH",
+    "damien|2026-07-21": "RH",
+    "damien|2026-07-27": "RH",
+    "damien|2026-07-28": "RH",
+    "yousra|2026-07-27": "RH",
+    "yousra|2026-07-28": "RH",
+    "yousra|2026-07-29": "RH",
+    "yousra|2026-07-30": "RH",
+    "damien|2026-07-22": "RH",
+    "johan|2026-09-02": "AB",
+    "johan|2026-09-03": "AB",
+    "johan|2026-09-04": "AB",
+    "johan|2026-09-05": "AB",
+    "johan|2026-09-10": "AB",
+    "johan|2026-09-11": "AB",
+    "johan|2026-09-12": "AB",
+    "johan|2026-09-13": "AB",
+    "johan|2026-09-14": "AB",
+    "johan|2026-09-18": "AB",
+    "johan|2026-09-20": "AB",
+    "johan|2026-09-21": "AB",
+    "johan|2026-09-22": "AB",
+    "johan|2026-09-26": "AB",
+    "johan|2026-09-27": "AB",
+    "johan|2026-09-28": "AB",
+    "johan|2026-10-01": "AB",
+    "johan|2026-10-02": "AB",
+    "johan|2026-10-03": "AB",
+    "johan|2026-10-04": "AB",
+    "johan|2026-10-05": "AB",
+    "johan|2026-10-09": "AB",
+    "johan|2026-10-10": "AB",
+    "johan|2026-10-11": "AB",
+    "johan|2026-10-12": "AB",
+    "johan|2026-10-16": "AB",
+    "johan|2026-10-17": "AB",
+    "johan|2026-10-18": "AB",
+    "johan|2026-10-23": "AB",
+    "johan|2026-10-24": "AB",
+    "johan|2026-10-19": "AB",
+    "johan|2026-10-25": "AB",
+    "johan|2026-10-26": "AB",
+    "johan|2026-10-27": "AB",
+    "johan|2026-09-19": "AB",
+    "damien|2026-09-30": "RH",
+    "damien|2026-09-29": "RH",
+    "damien|2026-10-06": "RH",
+    "damien|2026-10-07": "RH",
+    "damien|2026-10-08": "RH",
+    "yousra|2026-10-05": "RH",
+    "yousra|2026-10-06": "RH",
+    "yousra|2026-10-07": "RH",
+    "yousra|2026-10-08": "RH",
+    "damien|2026-10-27": "RH",
+    "yousra|2026-10-28": "RH",
+    "damien|2026-12-04": "CP",
+    "damien|2026-12-05": "RH",
+    "damien|2026-12-06": "RH",
+    "damien|2026-10-13": "RH",
+    "damien|2026-10-14": "RH",
+    "damien|2026-10-15": "RH",
+    "yousra|2026-10-12": "RH",
+    "yousra|2026-10-13": "RH",
+    "yousra|2026-10-14": "RH",
+    "yousra|2026-10-15": "RH",
+    "damien|2026-10-20": "RH",
+    "damien|2026-10-21": "RH",
+    "damien|2026-10-22": "RH",
+    "yousra|2026-10-19": "RH",
+    "yousra|2026-10-20": "RH",
+    "yousra|2026-10-21": "RH",
+    "yousra|2026-10-22": "RH",
+    "damien|2026-10-28": "RH",
+    "damien|2026-10-29": "RH",
+    "yousra|2026-10-26": "RH",
+    "yousra|2026-10-27": "RH",
+    "yousra|2026-10-29": "RH",
+    "damien|2026-11-03": "RH",
+    "yousra|2026-11-02": "RH",
+    "yousra|2026-11-03": "RH",
+    "yousra|2026-11-04": "RH",
+    "yousra|2026-11-05": "RH",
+    "damien|2026-11-02": "RH",
+    "damien|2026-11-10": "RH",
+    "damien|2026-11-11": "RH",
+    "damien|2026-11-12": "RH",
+    "yousra|2026-11-09": "RH",
+    "yousra|2026-11-10": "RH",
+    "yousra|2026-11-11": "RH",
+    "yousra|2026-11-12": "RH",
+    "damien|2026-11-16": "RH",
+    "damien|2026-11-17": "RH",
+    "damien|2026-11-18": "RH",
+    "damien|2026-11-19": "RH",
+    "yousra|2026-11-16": "RH",
+    "yousra|2026-11-17": "RH",
+    "yousra|2026-11-18": "RH",
+    "yousra|2026-11-19": "RH",
+    "damien|2026-11-23": "RH",
+    "damien|2026-11-25": "RH",
+    "damien|2026-11-26": "RH",
+    "yousra|2026-11-23": "RH",
+    "yousra|2026-11-24": "RH",
+    "yousra|2026-11-25": "RH",
+    "yousra|2026-11-26": "RH",
+    "damien|2026-09-28": "RH",
+    "yousra|2026-09-28": "RH",
+    "yousra|2026-09-29": "RH",
+    "yousra|2026-09-30": "RH",
+    "damien|2026-09-25": "RH",
+    "damien|2026-09-24": "RH",
+    "damien|2026-09-23": "RH",
+    "yousra|2026-09-24": "RH",
+    "yousra|2026-09-23": "RH",
+    "yousra|2026-09-22": "RH",
+    "yousra|2026-09-21": "RH",
+    "damien|2026-09-15": "RH",
+    "damien|2026-09-16": "RH",
+    "damien|2026-09-17": "RH",
+    "yousra|2026-09-14": "RH",
+    "yousra|2026-09-15": "RH",
+    "yousra|2026-09-16": "RH",
+    "yousra|2026-09-17": "RH",
+    "damien|2026-09-07": "RH",
+    "damien|2026-09-08": "RH",
+    "damien|2026-09-09": "RH",
+    "damien|2026-09-10": "RH",
+    "yousra|2026-09-09": "RH",
+    "yousra|2026-09-08": "RH",
+    "yousra|2026-09-07": "RH",
+    "damien|2026-09-01": "RH",
+    "damien|2026-08-31": "RH",
+    "yousra|2026-08-31": "RH",
+    "yousra|2026-09-01": "RH",
+    "yousra|2026-09-02": "RH",
+    "maxence|2026-10-01": "RH",
+    "damien|2026-10-01": "RH",
+    "yousra|2026-10-01": "RH",
+    "damien|2026-12-01": "RH",
+    "yousra|2026-11-30": "RH",
+    "yousra|2026-12-01": "RH",
+    "yousra|2026-12-02": "RH",
+    "yousra|2026-12-03": "RH",
+    "johan|2026-11-30": "RH",
+    "maxence|2026-12-02": "RH",
+    "damien|2026-12-07": "RH",
+    "damien|2026-12-10": "RH",
+    "yousra|2026-12-07": "RH",
+    "yousra|2026-12-08": "RH",
+    "yousra|2026-12-09": "RH",
+    "yousra|2026-12-10": "RH",
+    "damien|2026-12-14": "RH",
+    "yousra|2026-12-14": "RH",
+    "yousra|2026-12-15": "RH",
+    "yousra|2026-12-16": "RH",
+    "yousra|2026-12-17": "RH",
+    "damien|2026-12-21": "RH",
+    "damien|2026-12-23": "RH",
+    "yousra|2026-12-21": "RH",
+    "yousra|2026-12-22": "RH",
+    "yousra|2026-12-23": "RH",
+    "damien|2026-12-28": "RH",
+    "damien|2026-12-31": "RH",
+    "yousra|2026-12-28": "RH",
+    "yousra|2026-12-29": "RH",
+    "yousra|2026-12-31": "RH",
+    "maxence|2027-01-01": "RH",
+    "damien|2027-01-01": "RH",
+    "yousra|2027-01-01": "RH",
+    "johan|2027-01-01": "RH",
+    "damien|2026-11-06": "RH",
+    "maxence|2026-11-05": "RH",
+    "damien|2026-12-11": "CP",
+    "maxence|2026-12-08": "RH",
+    "maxence|2026-12-25": "RH",
+    "johan|2026-12-25": "RH",
+    "damien|2026-12-24": "RH",
+    "yousra|2026-12-24": "RH",
+    "damien|2026-12-18": "RH",
+    "johan|2026-12-15": "RH",
+    "maxence|2027-01-07": "RH",
+    "damien|2027-01-04": "RH",
+    "damien|2027-01-06": "RH",
+    "damien|2027-01-08": "RH",
+    "yousra|2027-01-04": "RH",
+    "yousra|2027-01-05": "RH",
+    "yousra|2027-01-06": "RH",
+    "yousra|2027-01-07": "RH",
+    "johan|2027-01-05": "RH",
+    "maxence|2027-01-14": "RH",
+    "damien|2027-01-11": "RH",
+    "damien|2027-01-13": "RH",
+    "damien|2027-01-15": "RH",
+    "yousra|2027-01-11": "RH",
+    "yousra|2027-01-12": "RH",
+    "yousra|2027-01-13": "RH",
+    "yousra|2027-01-14": "RH",
+    "johan|2027-01-12": "RH",
+    "maxence|2027-01-21": "RH",
+    "damien|2027-01-18": "RH",
+    "damien|2027-01-20": "RH",
+    "yousra|2027-01-18": "RH",
+    "yousra|2027-01-19": "RH",
+    "yousra|2027-01-20": "RH",
+    "yousra|2027-01-21": "RH",
+    "johan|2027-01-19": "RH",
+    "maxence|2027-01-28": "RH",
+    "damien|2027-01-25": "RH",
+    "yousra|2027-01-25": "RH",
+    "yousra|2027-01-26": "RH",
+    "damien|2026-10-30": "RH",
+    "johan|2026-11-04": "RH",
+    "damien|2027-01-26": "RH",
+    "johan|2027-01-28": "RH",
+    "yousra|2027-01-31": "RH",
+    "maxence|2027-01-27": "RH",
+    "johan|2027-01-27": "RH",
+    "damien|2027-01-31": "RH",
+    "yousra|2027-01-30": "RH",
+    "maxence|2026-12-06": "RH",
+    "johan|2026-12-03": "RH",
+    "maxence|2026-12-19": "RH",
+    "damien|2026-12-22": "RH",
+    "armelle-m-sr34|2027-01-10": "RH",
+    "armelle-m-sr34|2027-01-14": "RH",
+    "armelle-m-sr34|2027-01-16": "RH",
+    "armelle-m-sr34|2027-01-17": "RH",
+    "armelle-m-sr34|2027-01-11": "RH",
+    "armelle-m-sr34|2027-01-09": "RH",
+    "armelle-m-sr34|2027-01-18": "RH",
+    "armelle-m-sr34|2027-01-19": "RH",
+    "armelle-m-sr34|2027-01-23": "RH",
+    "armelle-m-sr34|2027-01-24": "RH",
+    "armelle-m-sr34|2027-01-31": "RH",
+    "armelle-m-sr34|2027-01-25": "RH",
+    "armelle-m-sr34|2027-01-26": "RH",
+    "armelle-m-sr34|2027-01-27": "RH",
+    "armelle-m-sr34|2027-01-28": "RH",
+    "armelle-m-sr34|2027-01-07": "RH",
+    "armelle-m-sr34|2027-01-12": "RH",
+    "armelle-m-sr34|2027-01-20": "RH",
+    "damien|2027-03-20": "CP",
+    "damien|2027-03-21": "CP",
+    "damien|2027-04-26": "CP",
+    "damien|2027-04-27": "CP",
+    "damien|2027-04-28": "CP",
+    "damien|2027-04-29": "CP",
+    "damien|2027-04-30": "CP",
+    "damien|2027-05-01": "CP",
+    "damien|2027-05-02": "CP",
+    "maxence|2026-12-29": "RH"
+  }
+}
