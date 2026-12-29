@@ -1,6 +1,6 @@
 {
   "_format": "morpheus-planning",
-  "_exportedAt": "2026-12-28T13:22:32.783Z",
+  "_exportedAt": "2026-12-29T17:11:01.050Z",
   "config": {
     "team": "Morpheus Experience",
     "employees": [
@@ -3054,17 +3054,19 @@
       "s1e": "22:00"
     },
     "maxence|2026-12-29": {
-      "role": "Bar",
-      "s2s": "13:30",
-      "s2e": "17:30"
-    },
-    "maxence|2026-12-30": {
       "role": "Repos",
       "_autoRest": true
     },
+    "maxence|2026-12-30": {
+      "role": "Bar",
+      "s1s": "11:30",
+      "s1e": "13:30",
+      "s2s": "",
+      "s2e": ""
+    },
     "maxence|2026-12-31": {
       "role": "Game master",
-      "s1s": "13:30",
+      "s1s": "09:30",
       "s1e": "22:00"
     },
     "maxence|2027-01-01": {
@@ -3087,15 +3089,15 @@
     },
     "damien|2026-12-29": {
       "role": "Game master",
-      "s1s": "17:30",
-      "s1e": "22:00",
+      "s1s": "09:30",
+      "s1e": "19:30",
       "s2s": "",
       "s2e": ""
     },
     "damien|2026-12-30": {
       "role": "Game master",
-      "s1s": "13:30",
-      "s1e": "22:00",
+      "s1s": "17:30",
+      "s1e": "20:30",
       "s2s": "",
       "s2e": ""
     },
@@ -3157,16 +3159,19 @@
     },
     "johan|2026-12-29": {
       "role": "Game master",
-      "s1s": "13:30",
-      "s1e": "22:00"
+      "s1s": "09:30",
+      "s1e": "20:00"
     },
     "johan|2026-12-30": {
-      "role": "Repos",
-      "_autoRest": true
+      "role": "Game master",
+      "s1s": "11:30",
+      "s1e": "17:30",
+      "s2s": "",
+      "s2e": ""
     },
     "johan|2026-12-31": {
       "role": "Bar",
-      "s1s": "13:30",
+      "s1s": "09:30",
       "s1e": "22:00"
     },
     "johan|2027-01-01": {
@@ -4095,8 +4100,6 @@
     "yousra|2027-01-26": "RH",
     "damien|2026-10-30": "RH",
     "johan|2026-11-04": "RH",
-    "johan|2026-12-30": "RH",
-    "maxence|2026-12-30": "RH",
     "damien|2027-01-26": "RH",
     "johan|2027-01-28": "RH",
     "yousra|2027-01-31": "RH",
@@ -4134,6 +4137,7 @@
     "damien|2027-04-29": "CP",
     "damien|2027-04-30": "CP",
     "damien|2027-05-01": "CP",
-    "damien|2027-05-02": "CP"
+    "damien|2027-05-02": "CP",
+    "maxence|2026-12-29": "RH"
   }
 }
